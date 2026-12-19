@@ -13,5 +13,3 @@ PHP · Laravel · Livewire · React · Next.js · Angular · TypeScript · JavaS
 ## Contato
 - LinkedIn: https://www.linkedin.com/in/pedro-lucas-41a838241/
 - E-mail: pedrolucas122737@gmail.com
-
-Uso ferramentas de IA para acelerar o que já sei fazer — prototipar, revisar e automatizar rotinas —, não para substituir o entendimento do código.
